@@ -11,12 +11,12 @@
 
 全网最全的社工库分享站点，不断更新在线社工库和Telegram社工库机器人信息，并对社工库的使用做出说明。
 
-地址： [https://www.mfsgk.com/](https://www.mfsgk.com/)。
+地址： [https://www.mfsgk.net/](https://www.mfsgk.net/)。
 
 
 ### 2.Privacy
 
-一个在线免费无需注册的隐私数据泄露检测工具，访问网站即可使用，详情：<a href="https://www.mfsgk.com/277.html" target="_blank" >Privacy ，个人数据泄漏检测，QQ绑定、微博绑定查询</a>。
+一个在线免费无需注册的隐私数据泄露检测工具，访问网站即可使用，详情：<a href="https://www.mfsgk.net/277.html" target="_blank" >Privacy ，个人数据泄漏检测，QQ绑定、微博绑定查询</a>。
 
 ### 3. LosePrivacy
 
@@ -43,10 +43,10 @@
 🔍暗精灵社工库是一个免费社工库查照片在线工具,支持猎魔模糊查询。 ~~不强制要求推广后才能使用，每日签到可获取积分~~ ，目前只能通过分享推广或充值后才能使用。
 
 
-<a href="https://www.mfsgk.com/18.html" target="_blank"><img src="pic/anjingling.png" alt="暗精灵社工库" border="0" style="width:380px;margin-left: 80px"></a>
+<a href="https://www.mfsgk.net/18.html" target="_blank"><img src="pic/anjingling.png" alt="暗精灵社工库" border="0" style="width:380px;margin-left: 80px"></a>
 
-* 社工库详情：[2026最新Telegram社工库-精灵](https://www.mfsgk.com/18.html)
-* 使用说明: [@免费公益社工库暗精灵](https://www.mfsgk.com/264.html)
+* 社工库详情：[2026最新Telegram社工库-精灵](https://www.mfsgk.net/18.html)
+* 使用说明: [@免费公益社工库暗精灵](https://www.mfsgk.net/264.html)
 
 
 <br>
@@ -78,11 +78,11 @@
 
 🔍可查询：身份户籍、开房记录、开房记录、快递地址、贷款记录、车牌车主、个人常用密码、QQ/邮箱/微博/网络账号、就职单位和银行开户等联系方式。
 
-<a href="https://www.mfsgk.com/154.html" target="_blank"><img src="pic/space.png" alt="Space社工库" border="0" style="width:380px;"></a>
+<a href="https://www.mfsgk.net/154.html" target="_blank"><img src="pic/space.png" alt="Space社工库" border="0" style="width:380px;"></a>
 
 
 * 地址: [@LSMCDLXBOT](https://t.me/LSMCDLXBOT?start=1) 
-* 教程：不会使用Telegram的看这里吧： <a href="https://www.mfsgk.com/88.html" target="_blank" >2026年最新社工库使用方法(Telegram社工库使用图文教程)</a>。
+* 教程：不会使用Telegram的看这里吧： <a href="https://www.mfsgk.net/88.html" target="_blank" >2026年最新社工库使用方法(Telegram社工库使用图文教程)</a>。
 
 备注：~每日签到可获取3次免费查询机会~，现在没有签到功能了。
 
@@ -173,7 +173,7 @@
 
 地址: [@DogeSGK_bot](https://www.shegongku.top/314.html)
 
-备注：~~每日签到可获取积分，**二要素验证功能，验证身份证号和姓名是否真实对应**~~ 这个社工库跑路了，试试其他[好用社工库](https://mfsgk.com/18.html)吧。
+备注：~~每日签到可获取积分，**二要素验证功能，验证身份证号和姓名是否真实对应**~~ 这个社工库跑路了，试试其他[好用社工库](https://mfsgk.net/18.html)吧。
 
 <br>
 
@@ -235,7 +235,7 @@
 
 🔍星盾社工库最新45亿电商数据：主要是用手机号或身份证号查 **快递信息**，将查出该手机号用户相关信息，包括但不限于：姓名，性别，年龄，身份证号、微博号、QQ号、快递地址、收件姓名、收件日期<br>
 
-地址链接: [@XingDun6Bot](https://www.mfsgk.com/25.html)
+地址链接: [@XingDun6Bot](https://www.mfsgk.net/25.html)
 <br>
 
 
@@ -247,6 +247,6 @@
 
 使用时直接发送手机号、QQ等信息查询即可。
 
-社工库地址: [@BOXsgkbot](https://www.mfsgk.com/30.html) 。
+社工库地址: [@BOXsgkbot](https://www.mfsgk.net/30.html) 。
 
-文章来源： [永久免费Telegram社工库分享](https://www.mfsgk.com/)。
+文章来源： [永久免费Telegram社工库分享](https://www.mfsgk.net/)。
