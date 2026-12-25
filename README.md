@@ -1,4 +1,4 @@
-# 2026最新免费社工库分享（更新中）
+# 2027最新免费社工库分享（更新中）
 
 **免费好用的 在线社工库查询网站 和 Telegram电报社工库机器人，可以查询平台帐号、密码、查qq绑定、查邮箱、查手机号、查身份证以及各种隐私数据是否泄露，看看你是否也处于数据外泄事件之中。**
 
@@ -16,7 +16,7 @@
 
 ### 2.Privacy
 
-一个在线免费无需注册的隐私数据泄露检测工具，访问网站即可使用，详情：<a href="https://www.mfsgk.net/277.html" target="_blank" >Privacy ，个人数据泄漏检测，QQ绑定、微博绑定查询</a>。
+一个在线免费无需注册的隐私数据泄露检测工具，访问网站即可使用，详情：<a href="https://www.mfsgk.net/lose-privacy-online-shegongku-tools/" target="_blank" >Privacy ，个人数据泄漏检测，QQ绑定、微博绑定查询</a>。
 
 ### 3. LosePrivacy
 
@@ -43,10 +43,10 @@
 🔍暗精灵社工库是一个免费社工库查照片在线工具,支持猎魔模糊查询。 ~~不强制要求推广后才能使用，每日签到可获取积分~~ ，目前只能通过分享推广或充值后才能使用。
 
 
-<a href="https://www.mfsgk.net/18.html" target="_blank"><img src="pic/anjingling.png" alt="暗精灵社工库" border="0" style="width:380px;margin-left: 80px"></a>
+<a href="https://www.mfsgk.net/telegram-free-shegongku-bot-anjingling-ajl/" target="_blank"><img src="pic/anjingling.png" alt="暗精灵社工库" border="0" style="width:380px;margin-left: 80px"></a>
 
-* 社工库详情：[2026最新Telegram社工库-精灵](https://www.mfsgk.net/18.html)
-* 使用说明: [@免费公益社工库暗精灵](https://www.mfsgk.net/264.html)
+* 社工库账号：[@暗精灵社工库](https://t.me/AJL05_bot?start=7503613403)
+* 使用说明: [@免费公益社工库暗精灵](https://www.mfsgk.net/telegram-free-shegongku-bot-anjingling-ajl/)
 
 
 <br>
